@@ -1,0 +1,9 @@
+Subscale,Pre Median,Post Median,W statistic,p-value,Significant?,Effect size (r),Effect magnitude,Direction
+Anger,4.25,4.38,60.5,0.46,No,0.209,Small,Increase
+Contempt,2.00,1.75,40.0,0.085,No,0.477,Medium,Decrease
+Enthusiasm,3.38,3.75,63.5,0.346,No,0.257,Small,Increase
+Powerlessness,3.25,3.25,71.5,0.352,No,0.247,Small,Decrease
+Guilt,3.12,3.50,43.5,0.359,No,0.275,Small,Increase
+Isolation,3.00,3.00,102.0,0.925,No,0.029,Small,Decrease
+Anxiety,4.00,4.38,48.0,0.8,No,0.086,Small,Increase
+Sorrow,4.38,4.75,29.5,0.473,No,0.244,Small,Increase
